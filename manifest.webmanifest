@@ -1,0 +1,15 @@
+{
+  "name": "Yıldız Limanı",
+  "short_name": "Yıldız Limanı",
+  "description": "Ana gemini kur, istasyonlarla ticaret yap, yeni bölgeler keşfet.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b16",
+  "theme_color": "#0f1424",
+  "icons": [
+    { "src": "gorsel/ana-gemi-buyuk.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+  ]
+}
